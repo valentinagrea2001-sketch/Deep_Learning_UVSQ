@@ -59,6 +59,10 @@ Here is the content of the course of Deep Learning at the University of Versaill
 
 12) Example of document classification with CNN and transformer.
 
+13) Example of binary semantic segmentation.
+
+    > with a 4 layers CNN, encoder-decoder, U-Net.
+
 ------------
 
 *For each topic, you will find an exercise sheet in Python.*
